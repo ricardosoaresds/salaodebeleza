@@ -20,7 +20,7 @@ export const messages = {
     unavailable: 'Sem horários para este dia e serviço. Escolha outra data.',
     chooseTime: 'Selecione um horário', schedule: 'Terça a sexta, 9h–18h. Sábado, 9h–16h.',
     storageError: 'O armazenamento local está indisponível. A simulação não foi salva.',
-    footer: 'Projeto de portfólio iniciado em 2022.', top: 'Voltar ao topo ↑',
+    footer: 'Projeto de portfólio iniciado em 2022.', top: 'Voltar ao topo',
     pageTitle: 'The Black Salon | Estúdio de cachos',
   },
   en: {
@@ -44,7 +44,7 @@ export const messages = {
     unavailable: 'No times for this date and service. Choose another date.',
     chooseTime: 'Select a time', schedule: 'Tuesday to Friday, 09:00–18:00. Saturday, 09:00–16:00.',
     storageError: 'Local storage is unavailable. The change could not be saved.',
-    footer: 'Portfolio project started in 2022.', top: 'Back to top ↑',
+    footer: 'Portfolio project started in 2022.', top: 'Back to top',
     pageTitle: 'The Black Salon | Natural hair studio',
   },
 }

@@ -1,294 +1,84 @@
-<!DOCTYPE html>
-<html lang="pt_BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>BlackSalon</title>
-
-    <!-- ICONS -->
-    <link rel="stylesheet" href="assets/style.css" />
-
-    <!------- Swiper --------->
-    <link
-      rel="stylesheet"
-      href="https://unpkg.com/swiper@8/swiper-bundle.min.css"
-    />
-
-    <!--STYLES-->
-    <link rel="stylesheet" href="style.css" />
-
-    <!-- FONTS -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Poppins:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <header id="header">
-      <nav class="container">
-        <a class="logo" href="#">TheBlack<span>salon.</span></a>
-        <!----- MENU ------>
-        <div class="menu">
-          <ul class="grid">
-            <li><a class="title" href="#home">Início</a></li>
-            <li><a class="title" href="#about">Sobre</a></li>
-            <li><a class="title" href="#services">Serviços</a></li>
-            <li><a class="title" href="#testimonials">Depoimentos</a></li>
-            <li><a class="title" href="#contact">Contato</a></li>
-          </ul>
-        </div>
-        <!------ /MENU ------->
-        <div class="toggle icon-menu"></div>
-        <div class="toggle icon-close"></div>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="The Black Salon, um projeto de portfólio com experiências de cuidado para cabelos naturais.">
+  <title>The Black Salon | Estúdio de cachos</title>
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-text="skip">Ir para o conteúdo</a>
+  <header class="site-header" id="home">
+    <div class="wrap top">
+      <a class="brand" href="#home">The Black <em>Salon.</em></a>
+      <nav aria-label="Navegação principal" data-label="nav">
+        <a href="#services" data-text="services">Serviços</a>
+        <a href="#about" data-text="about">O estúdio</a>
+        <a href="#booking" data-text="booking">Agenda demo</a>
       </nav>
-    </header>
-
-    <main>
-      <!-- HOME -->
-      <section class="section" id="home">
-        <div class="container grid">
-          <div class="image">
-            <img
-              src="https://media.istockphoto.com/photos/hair-stylist-in-brazil-picture-id1321545990?b=1&k=20&m=1321545990&s=170667a&w=0&h=qqy04nUCXKoyTT4t3DrWPwo4311hPY42Ki3v6CujbyA="
-              alt="Mulher sorrindo penteando o cabelo de outra mulher "
-            />
-          </div>
-          <div class="text">
-            <h2 class="title">Saúde natural para os seus cachos</h2>
-            <p>
-              Um salão exclusivo em São Paulo, especializado em tratamentos
-              naturais para cabelos cacheados
-            </p>
-            <a class="button" href="#">Agende seu Horário</a>
-          </div>
+      <div class="languages" role="group" aria-label="Idioma" data-label="language">
+        <button type="button" data-language="pt-BR" lang="pt-BR" aria-label="Português" aria-pressed="true">PT</button>
+        <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-text="eyebrow">Estúdio de cabelos naturais</p>
+          <h1 id="hero-title"><span data-text="hero1">Seus cachos,</span><br><em data-text="hero2">do seu jeito.</em></h1>
+          <p class="lede" data-text="intro">Cortes e tratamentos pensados para valorizar a textura, o movimento e o jeito como você usa seu cabelo.</p>
+          <a class="button" href="#booking"><span data-text="cta">Simular agendamento</span></a>
+          <p class="hero-note" data-text="heroNote">Projeto de portfólio · Agenda demonstrativa</p>
         </div>
-      </section>
-
-      <div class="divider-1"></div>
-
-      <!-- ABOUT -->
-      <section class="section" id="about">
-        <div class="container grid">
-          <div class="image">
-            <img
-              src="https://media.istockphoto.com/photos/hairstylists-braiding-and-extending-a-clients-hair-in-salon-picture-id1350573811?b=1&k=20&m=1350573811&s=170667a&w=0&h=AtVvf4INQrwQjcna1g5Cd-xS3cdxB2xTtBRy2NCTf7M="
-              alt="Mulher trançando cabelo"
-            />
+        <div class="portrait"><img src="./assets/editorial.webp" width="864" height="1080" fetchpriority="high" alt="Retrato editorial de uma mulher com cabelos crespos naturais" data-alt="portrait"></div>
+      </div>
+    </section>
+    <section class="wrap section" id="services" aria-labelledby="services-title">
+      <p class="eyebrow" data-text="services">Serviços</p>
+      <h2 id="services-title" data-text="servicesTitle">Cuidados para cada textura</h2>
+      <ul class="services-list">
+        <li><h3 data-text="cut">Corte para cachos</h3><p data-text="cutDescription">Um corte pensado para o caimento natural e para o volume que você prefere.</p><span class="duration">60 min</span></li>
+        <li><h3 data-text="hydration">Hidratação profunda</h3><p data-text="hydrationDescription">Uma sessão de cuidado para fios que precisam de maciez e desembaraço.</p><span class="duration">90 min</span></li>
+        <li><h3 data-text="styling">Finalização</h3><p data-text="stylingDescription">Técnicas de definição e secagem para experimentar uma nova forma de finalizar.</p><span class="duration">30 min</span></li>
+      </ul>
+    </section>
+    <section class="about-band" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div><p class="eyebrow" data-text="about">O estúdio</p><h2 id="about-title" data-text="aboutTitle">A textura guia o cuidado.</h2></div>
+        <p data-text="aboutBody">The Black Salon nasceu como um exercício de desenvolvimento front-end em 2022. Esta versão imagina um estúdio especializado em cabelos naturais e usa um catálogo fictício para demonstrar uma experiência de agendamento.</p>
+      </div>
+    </section>
+    <section class="wrap section booking-grid" id="booking" aria-labelledby="booking-title">
+      <div>
+        <p class="eyebrow" data-text="booking">Agenda demo</p>
+        <h2 id="booking-title" data-text="bookingTitle">Experimente a agenda.</h2>
+        <p class="notice" id="demo-notice" data-text="notice">Este é um simulador. Nenhuma reserva real é feita. Suas simulações ficam neste navegador; o formulário não solicita dados pessoais.</p>
+      </div>
+      <div class="booking-card">
+        <noscript><p>Ative o JavaScript para usar a agenda demo. Enable JavaScript to use demo booking.</p></noscript>
+        <form id="booking-form" aria-describedby="demo-notice" hidden>
+          <div class="field"><label for="service" data-text="service">Serviço</label><select id="service" required></select></div>
+          <div class="field-pair">
+            <div class="field"><label for="date" data-text="date">Data</label><input type="date" id="date" required></div>
+            <div class="field"><label for="time" data-text="time">Horário</label><select id="time" required></select></div>
           </div>
-          <div class="text">
-            <h2 class="title"></h2>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit.
-              Consectetur qui unde magnam adipisci ducimus esse libero, fuga
-              deserunt saepe modi recusandae, quidem minus asperiores doloribus
-              ipsum, incidunt eum fugit harum.
-            </p>
-            <br />
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque
-              omnis earum animi asperiores libero perspiciatis rerum temporibus
-              sint corrupti cumque itaque aliquid, voluptas ducimus
-              consequuntur. Vitae velit officiis numquam alias.
-            </p>
-            <br />
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit.
-              Voluptatum perspiciatis recusandae, aliquam maxime quia corrupti
-              consequatur a nihil nobis, est excepturi! Sint praesentium nihil
-              enim iure est placeat natus eveniet.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <div class="divider-1"></div>
-
-      <!-- SERVICES -->
-      <section class="section" id="services">
-        <div class="container grid">
-          <header>
-            <h2 class="title">Serviços</h2>
-            <p class="subtitle">
-              Com mais de 10 anos no mercado, <strong> Black Salon </strong> já
-              conquistou clientes em inúmeros países com seus tratamentos
-              exclusivos e totamente naturais.
-            </p>
-          </header>
-          <div class="cards grid">
-            <div class="card">
-              <i class="icon-woman-hair"></i>
-              <h2 class="title">Terapia Capilar</h2>
-              <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint
-                quisquam tempore architecto corporis. Molestiae voluptatum
-                dolorem aperiam deserunt? Architecto veritatis explicabo
-                pariatur in dolorum praesentium quae nesciunt placeat reiciendis
-                recusandae!
-              </p>
-            </div>
-            <div class="card">
-              <i class="icon-trim"></i>
-              <h2 class="title">Corte</h2>
-              <p>
-                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
-                Eveniet natus deleniti, placeat error voluptates accusamus animi
-                vel sit corrupti nulla repellat repudiandae rem. Harum atque
-                veritatis placeat, quasi obcaecati amet.
-              </p>
-            </div>
-            <div class="card">
-              <i class="icon-cosmetic"></i>
-              <h2 class="title">Tratamento</h2>
-              <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum
-                aliquam voluptatum quis voluptatem doloremque autem tempore rem
-                illum quod temporibus perspiciatis odit consequuntur eius dolore
-                ad, beatae mollitia consequatur optio.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <div class="divider-1"></div>
-
-      <!-- TESTIMONIALS -->
-      <section class="section" id="testimonials">
-        <div class="container">
-          <header>
-            <h2 class="title">Depoimentos de quem já passou por aqui</h2>
-          </header>
-          <div class="testimonials swiper-container">
-            <div class="swiper-wrapper">
-              <div class="testimonial swiper-slide">
-                <blockquote>
-                  <p>
-                    <span>&ldquo;</span>
-                    Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-                    Quas eveniet maiores provident eaque recusandae assumenda
-                    voluptates voluptatem id sunt, perspiciatis maxime earum
-                    saepe cupiditate veritatis rerum nisi aperiam qui aliquam!
-                  </p>
-                  <cite>
-                    <img
-                      src="https://randomuser.me/api/portraits/women/30.jpg"
-                      alt="foto de Wanessa Souza"
-                    />
-                    Wanessa Souza
-                  </cite>
-                </blockquote>
-              </div>
-
-              <div class="testimonial swiper-slide">
-                <blockquote>
-                  <p>
-                    <span>&ldquo;</span>
-                    Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-                    Quas eveniet maiores provident eaque recusandae assumenda
-                    voluptates voluptatem id sunt, perspiciatis maxime earum
-                    saepe cupiditate veritatis rerum nisi aperiam qui aliquam!
-                  </p>
-                  <cite>
-                    <img
-                      src="assets/photos/alicia.jpg"
-                      alt="foto de Alicia Keys"
-                    />
-                    Alicia Keys
-                  </cite>
-                </blockquote>
-              </div>
-
-              <div class="testimonial swiper-slide">
-                <blockquote>
-                  <p>
-                    <span>&ldquo;</span>
-                    Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-                    Quas eveniet maiores provident eaque recusandae assumenda
-                    voluptates voluptatem id sunt, perspiciatis maxime earum
-                    saepe cupiditate veritatis rerum nisi aperiam qui aliquam!
-                  </p>
-                  <cite>
-                    <img
-                      src="assets/photos/dario.jpg"
-                      alt="foto de Dario Martim"
-                    />
-                    Dario Martim
-                  </cite>
-                </blockquote>
-              </div>
-            </div>
-            <div class="swiper-pagination"></div>
-          </div>
-        </div>
-      </section>
-
-      <div class="divider-1"></div>
-
-      <!-- CONTACT -->
-      <section class="section" id="contact">
-        <div class="container grid">
-          <div class="text">
-            <h2 class="title">Entre em contato com a gente</h2>
-            <p>
-              Entre em contato com a BlackSalon, queremos tirar suas dúvidas,
-              ouvir suas críticas e sugestões.
-            </p>
-            <br />
-            <a
-              href="https://api.whatsapp.com/send?phone=+5567996228623&text=Oi! Gostaria de agendar um horário?"
-              class="button"
-              target="_blank"
-              ><i class="icon-whatsapp"></i>Entrar em contato</a
-            >
-          </div>
-
-          <div class="links">
-            <ul class="grid">
-              <li><i class="icon-whatsapp"></i>67 9965 6893</li>
-              <li><i class="icon-map-pin"></i>Rua Cabedelo 1166</li>
-              <li><i class="icon-mail"></i>contato@blacksalon.com.br</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <div class="divider-1"></div>
-    </main>
-
-    <footer class="section">
-      <div class="container grid">
-        <div class="brand">
-          <a class="logo logo-alt" href="#home">TheBlack<span>salon.</span></a>
-          <p>©2022 TheBlacksalon</p>
-          <p>Todos os direitos reservados</p>
-        </div>
-
-        <div class="social grid">
-          <a href="https://facebook.com" target="_blank"
-            ><i class="icon-facebook"></i
-          ></a>
-          <a href="https://instagram.com" target="_blank"
-            ><i class="icon-instagram"></i
-          ></a>
-          <a href="https://youtube.com" target="_blank"
-            ><i class="icon-youtube"></i
-          ></a>
+          <p class="availability" id="availability" role="status"></p>
+          <button class="button" type="submit" data-text="submit">Salvar simulação</button>
+        </form>
+        <p class="confirmation" id="confirmation" role="status"></p>
+        <div id="saved-bookings" hidden>
+          <h3 data-text="saved">Simulações neste navegador</h3>
+          <ul id="booking-list"></ul>
         </div>
       </div>
-    </footer>
-
-    <a href="#home" class="back-to-top"><i class="icon-arrow-up"></i></a>
-
-    <!-- ---Swiper--- -->
-    <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
-
-    <!-- ScrollReveal-->
-    <script src="https://unpkg.com/scrollreveal"></script>
-
-    <!---- Main ------>
-    <script src="main.js"></script>
-  </body>
+    </section>
+  </main>
+  <footer><div class="wrap footer"><a class="brand" href="#home">The Black <em>Salon.</em></a><p data-text="footer">Projeto de portfólio iniciado em 2022.</p><a href="#home" data-text="top">Voltar ao topo</a></div></footer>
+</body>
 </html>

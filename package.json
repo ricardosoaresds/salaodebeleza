@@ -1,0 +1,15 @@
+{
+  "name": "the-black-salon",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test tests/booking.test.js",
+    "test:browser": "playwright test",
+    "build": "node scripts/build.js"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.56.0"
+  }
+}
